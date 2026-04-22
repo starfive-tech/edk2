@@ -35,7 +35,7 @@
   RngDxe.c
   RngDxeInternals.h
 
-[Sources.IA32, Sources.X64]
+[Sources.IA32, Sources.X64, Sources.RISCV64]
   Rand/RngDxe.c
   Rand/RdRand.c
   Rand/AesCore.c
